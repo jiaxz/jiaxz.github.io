@@ -1,4 +1,18 @@
 window.PUBLIC_DATA = {
+  "site": {
+    "primaryUrl": "https://jiaxingzhang.com/",
+    "domains": [
+      "jiaxingzhang.com",
+      "www.jiaxingzhang.com"
+    ],
+    "icp": {
+      "number": "京ICP备2026085967号-1",
+      "organizerNumber": "京ICP备2026085967号",
+      "lookupUrl": "https://beian.miit.gov.cn/",
+      "status": "approved",
+      "verifiedDate": "2026-12-08"
+    }
+  },
   "profile": {
     "name": "张家兴",
     "englishName": "Jiaxing Zhang",
