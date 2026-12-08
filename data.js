@@ -348,7 +348,7 @@ window.PUBLIC_DATA = {
         "expressionList": "观点与对话列表",
         "expressionCount": "{count} 项内容",
         "aboutArchive": "内容说明",
-        "archiveDescription": "演讲、课程、圆桌、播客与文字访谈按时间整理。内容链接指向音视频、文字实录或公开报道。",
+        "archiveDescription": "演讲、课程、圆桌、播客与文字访谈按时间整理。链接包括音视频、文字实录、公开报道及活动页面。",
         "publicationsEyebrow": "PUBLICATIONS & PATENTS",
         "publicationsDescription": "从早期计算物理、数据并行系统，到深度学习、大模型与具身智能。这里收录研究论文与授权专利，论文按时间倒序排列。",
         "resultType": "成果类型",
@@ -428,7 +428,7 @@ window.PUBLIC_DATA = {
         "expressionList": "Perspectives and conversations",
         "expressionCount": "{count} entries",
         "aboutArchive": "About this archive",
-        "archiveDescription": "Talks, courses, panels, podcasts and interviews in chronological order, with links to recordings, transcripts and published coverage.",
+        "archiveDescription": "Talks, courses, panels, podcasts and interviews in chronological order, with links to recordings, transcripts, published coverage and event pages.",
         "publicationsEyebrow": "PUBLICATIONS & PATENTS",
         "publicationsDescription": "From computational physics and data-parallel systems to deep learning, large models and embodied intelligence. Research papers and granted patents, with papers in chronological order.",
         "resultType": "Publication type",
@@ -491,6 +491,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2026-11-21",
       "dateDetail": "",
       "year": 2026,
+      "sortKey": "2026-11-21",
+      "datePrecision": "source",
       "stage": "北京中关村学院",
       "event": "2026奇点智能技术大会",
       "type": "圆桌论坛",
@@ -519,44 +521,13 @@ window.PUBLIC_DATA = {
       }
     },
     {
-      "id": 87,
-      "date": "2026-07-19 录制；07-27 发布",
-      "dateLabel": "2026-07-19",
-      "dateDetail": "录制；07-27 发布",
-      "year": 2026,
-      "stage": "招商局集团 / 狮子山",
-      "event": "华泰证券“泰度 Voice”播客 S4E2",
-      "type": "播客访谈",
-      "title": "机器人上岗、Agent 接班，当 AI 开始“做事”，人类的出路在哪？",
-      "category": "访谈与文字",
-      "shortType": "播客",
-      "contentLinks": [
-        {
-          "label": "完整音频与时间轴 ↗",
-          "url": "https://www.xiaoyuzhoufm.com/episode/6a670ce36356eb2d9be91e3e"
-        }
-      ],
-      "evidenceLinks": [
-        {
-          "label": "Apple Podcasts 节目页",
-          "url": "https://podcasts.apple.com/cn/podcast/s4e2-%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%B8%8A%E5%B2%97-agent%E6%8E%A5%E7%8F%AD-%E5%BD%93ai%E5%BC%80%E5%A7%8B-%E5%81%9A%E4%BA%8B-%E4%BA%BA%E7%B1%BB%E7%9A%84%E5%87%BA%E8%B7%AF%E5%9C%A8%E5%93%AA/id1582127329?i=1000778508841"
-        }
-      ],
-      "publicNote": "活动日与发布日的区别见日期说明。",
-      "translations": {
-        "en": {
-          "title": "Robots at Work, Agents Take Over: The Human Role When AI Starts Doing",
-          "event": "Huatai Securities · Taidu Voice Podcast S4E2",
-          "type": "Podcast interview"
-        }
-      }
-    },
-    {
       "id": 86,
       "date": "2026-07-19",
       "dateLabel": "2026-07-19",
       "dateDetail": "",
       "year": 2026,
+      "sortKey": "2026-07-19",
+      "datePrecision": "source",
       "stage": "招商局集团 / 狮子山",
       "event": "2026 世界人工智能大会·华泰证券金融科技论坛",
       "type": "主题分享",
@@ -585,11 +556,48 @@ window.PUBLIC_DATA = {
       }
     },
     {
+      "id": 87,
+      "date": "2026-07-19 录制；07-27 发布",
+      "dateLabel": "2026-07-19",
+      "dateDetail": "录制；07-27 发布",
+      "year": 2026,
+      "sortKey": "2026-07-19",
+      "datePrecision": "source",
+      "stage": "招商局集团 / 狮子山",
+      "event": "华泰证券“泰度 Voice”播客 S4E2",
+      "type": "播客访谈",
+      "title": "机器人上岗、Agent 接班，当 AI 开始“做事”，人类的出路在哪？",
+      "category": "访谈与文字",
+      "shortType": "播客",
+      "contentLinks": [
+        {
+          "label": "完整音频与时间轴 ↗",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6a670ce36356eb2d9be91e3e"
+        }
+      ],
+      "evidenceLinks": [
+        {
+          "label": "Apple Podcasts 节目页",
+          "url": "https://podcasts.apple.com/cn/podcast/s4e2-%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%B8%8A%E5%B2%97-agent%E6%8E%A5%E7%8F%AD-%E5%BD%93ai%E5%BC%80%E5%A7%8B-%E5%81%9A%E4%BA%8B-%E4%BA%BA%E7%B1%BB%E7%9A%84%E5%87%BA%E8%B7%AF%E5%9C%A8%E5%93%AA/id1582127329?i=1000778508841"
+        }
+      ],
+      "publicNote": "活动日与发布日的区别见日期说明。",
+      "translations": {
+        "en": {
+          "title": "Robots at Work, Agents Take Over: The Human Role When AI Starts Doing",
+          "event": "Huatai Securities · Taidu Voice Podcast S4E2",
+          "type": "Podcast interview"
+        }
+      }
+    },
+    {
       "id": 85,
       "date": "2026-03-27—28",
       "dateLabel": "2026-03-27—28",
       "dateDetail": "",
       "year": 2026,
+      "sortKey": "2026-03-27—28",
+      "datePrecision": "source",
       "stage": "招商局集团 / 狮子山",
       "event": "全国新质生产力与智能产业发展大会",
       "type": "大会报告",
@@ -622,11 +630,73 @@ window.PUBLIC_DATA = {
       }
     },
     {
+      "id": 104,
+      "date": "2026-03-15",
+      "dateLabel": "2026-03-15",
+      "dateDetail": "",
+      "year": 2026,
+      "sortKey": "2026-03-15",
+      "datePrecision": "source",
+      "stage": "招商局集团 / 狮子山",
+      "event": "AI、人与城市——UABB科学家研讨会",
+      "type": "主题演讲",
+      "title": "AI、人与城市",
+      "category": "演讲与报告",
+      "shortType": "演讲 / 报告",
+      "contentLinks": [],
+      "evidenceLinks": [
+        {
+          "label": "活动预告",
+          "url": "https://www.sohu.com/a/995718714_121119388"
+        }
+      ],
+      "publicNote": "目前没有公开内容直链；已确认参与。",
+      "translations": {
+        "en": {
+          "title": "AI, People and Cities",
+          "event": "AI, People and Cities · UABB Scientists Symposium",
+          "type": "Keynote"
+        }
+      }
+    },
+    {
+      "id": 105,
+      "date": "2026-03（具体活动日未公开）",
+      "dateLabel": "2026-03",
+      "dateDetail": "",
+      "year": 2026,
+      "sortKey": "2026-03",
+      "datePrecision": "source",
+      "stage": "招商局集团 / 狮子山",
+      "event": "“城市作为艺术实验室”研讨会暨“深圳·城市艺术实验室”启动项目",
+      "type": "研讨分享",
+      "title": "城市作为艺术实验室",
+      "category": "演讲与报告",
+      "shortType": "演讲 / 报告",
+      "contentLinks": [],
+      "evidenceLinks": [
+        {
+          "label": "公众号预告检索",
+          "url": "https://weixin.sogou.com/weixin?type=2&query=%E5%9F%8E%E5%B8%82%E4%BD%9C%E4%B8%BA%E8%89%BA%E6%9C%AF%E5%AE%9E%E9%AA%8C%E5%AE%A4%E7%A0%94%E8%AE%A8%E4%BC%9A%20%E5%BC%A0%E5%AE%B6%E5%85%B4"
+        }
+      ],
+      "publicNote": "目前没有公开内容直链；已确认参与。",
+      "translations": {
+        "en": {
+          "title": "The City as an Art Laboratory",
+          "event": "The City as an Art Laboratory Symposium and Shenzhen Urban Art Laboratory Launch",
+          "type": "Symposium talk"
+        }
+      }
+    },
+    {
       "id": 84,
       "date": "2026-02-02",
       "dateLabel": "2026-02-02",
       "dateDetail": "",
       "year": 2026,
+      "sortKey": "2026-02-02",
+      "datePrecision": "source",
       "stage": "招商局集团 / 狮子山",
       "event": "“CCF 走进河套”前沿论坛",
       "type": "圆桌论坛",
@@ -660,6 +730,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2025-12-13",
       "dateDetail": "",
       "year": 2025,
+      "sortKey": "2025-12-13",
+      "datePrecision": "source",
       "stage": "招商局集团 / 狮子山",
       "event": "粤港澳院士峰会系列·人工智能前沿研讨会",
       "type": "主题演讲",
@@ -693,6 +765,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2025-12-11",
       "dateDetail": "",
       "year": 2025,
+      "sortKey": "2025-12-11",
+      "datePrecision": "source",
       "stage": "招商局集团 / 狮子山",
       "event": "2025 河套创新论坛",
       "type": "高峰对话",
@@ -726,6 +800,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2025-12-08",
       "dateDetail": "",
       "year": 2025,
+      "sortKey": "2025-12-08",
+      "datePrecision": "source",
       "stage": "招商局集团 / 狮子山",
       "event": "中国文化产业投资（深圳）年会",
       "type": "大会发言（具体环节未披露）",
@@ -754,11 +830,43 @@ window.PUBLIC_DATA = {
       }
     },
     {
+      "id": 103,
+      "date": "2025-11-29",
+      "dateLabel": "2025-11-29",
+      "dateDetail": "",
+      "year": 2025,
+      "sortKey": "2025-11-29",
+      "datePrecision": "source",
+      "stage": "招商局集团 / 狮子山",
+      "event": "南方科技大学科技管理公开课",
+      "type": "公开课/专题讲授",
+      "title": "具身纪元：AI 赋能未来科技新引擎",
+      "category": "课程与讲座",
+      "shortType": "课程 / 讲座",
+      "contentLinks": [],
+      "evidenceLinks": [
+        {
+          "label": "课程预告",
+          "url": "https://www.sohu.com/a/956285177_121954636"
+        }
+      ],
+      "publicNote": "目前没有公开内容直链；已确认参与。",
+      "translations": {
+        "en": {
+          "title": "The Embodied Era: AI as a New Engine for Future Technology",
+          "event": "SUSTech Technology Management Open Class",
+          "type": "Public lecture"
+        }
+      }
+    },
+    {
       "id": 80,
       "date": "2025-11-20",
       "dateLabel": "2025-11-20",
       "dateDetail": "",
       "year": 2025,
+      "sortKey": "2025-11-20",
+      "datePrecision": "source",
       "stage": "招商局集团 / 狮子山",
       "event": "北京智源大会·具身智能 OpenDay",
       "type": "圆桌论坛",
@@ -792,6 +900,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2025-11-14",
       "dateDetail": "",
       "year": 2025,
+      "sortKey": "2025-11-14",
+      "datePrecision": "source",
       "stage": "招商局集团 / 狮子山",
       "event": "第二十七届中国国际高新技术成果交易会",
       "type": "主题演讲",
@@ -825,6 +935,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2025-11-06",
       "dateDetail": "",
       "year": 2025,
+      "sortKey": "2025-11-06",
+      "datePrecision": "source",
       "stage": "招商局集团 / 狮子山",
       "event": "第二十六届深圳读书月南山区分会场暨 2025“未来城市”科幻文学图书奖活动",
       "type": "未来先锋高端对话",
@@ -858,6 +970,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2025-09-09",
       "dateDetail": "",
       "year": 2025,
+      "sortKey": "2025-09-09",
+      "datePrecision": "source",
       "stage": "招商局集团 / 狮子山",
       "event": "福田区生物医药企业出海专题活动",
       "type": "主题演讲",
@@ -891,6 +1005,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2025-08-28",
       "dateDetail": "",
       "year": 2025,
+      "sortKey": "2025-08-28",
+      "datePrecision": "source",
       "stage": "招商局集团 / 狮子山",
       "event": "2025 深圳国际通用人工智能大会（AGIC）",
       "type": "主题演讲",
@@ -924,6 +1040,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2025-08-06",
       "dateDetail": "",
       "year": 2025,
+      "sortKey": "2025-08-06",
+      "datePrecision": "source",
       "stage": "招商局集团",
       "event": "界面新闻",
       "type": "人物专访",
@@ -952,11 +1070,73 @@ window.PUBLIC_DATA = {
       }
     },
     {
+      "id": 95,
+      "date": "2025-06-12（官方预告海报日期；本人确认实际主讲）",
+      "dateLabel": "2025-06-12",
+      "dateDetail": "",
+      "year": 2025,
+      "sortKey": "2025-06-12",
+      "datePrecision": "source",
+      "stage": "招商局集团 / 狮子山",
+      "event": "北京大学汇丰商学院MBA“创讲堂”",
+      "type": "课程/专题讲授",
+      "title": "世界与模型",
+      "category": "课程与讲座",
+      "shortType": "课程 / 讲座",
+      "contentLinks": [],
+      "evidenceLinks": [
+        {
+          "label": "北大汇丰MBA六月活动预告及官方海报",
+          "url": "https://mba.phbs.pku.edu.cn/info/1391/26051.htm"
+        }
+      ],
+      "publicNote": "目前没有公开内容直链；已确认参与。",
+      "translations": {
+        "en": {
+          "title": "Worlds and Models",
+          "event": "Peking University HSBC Business School MBA · Chuang Lecture Series",
+          "type": "Guest lecture"
+        }
+      }
+    },
+    {
+      "id": 99,
+      "date": "2025-06-06（沿原表日期）",
+      "dateLabel": "2025-06-06",
+      "dateDetail": "",
+      "year": 2025,
+      "sortKey": "2025-06-06",
+      "datePrecision": "source",
+      "stage": "招商局集团 / 狮子山",
+      "event": "AIRS 2025 人工智能与机器人国际研讨会",
+      "type": "圆桌论坛",
+      "title": "具身智能前沿与场景展望",
+      "category": "圆桌与对谈",
+      "shortType": "圆桌 / 对谈",
+      "contentLinks": [],
+      "evidenceLinks": [
+        {
+          "label": "原活动页",
+          "url": "https://airs.cuhk.edu.cn/event/1311"
+        }
+      ],
+      "publicNote": "目前没有公开内容直链；已确认参与。",
+      "translations": {
+        "en": {
+          "title": "Frontiers and Application Prospects of Embodied Intelligence",
+          "event": "AIRS 2025 International Symposium on Artificial Intelligence and Robotics",
+          "type": "Panel discussion"
+        }
+      }
+    },
+    {
       "id": 74,
       "date": "2025-05-24",
       "dateLabel": "2025-05-24",
       "dateDetail": "",
       "year": 2025,
+      "sortKey": "2025-05-24",
+      "datePrecision": "source",
       "stage": "招商局集团 / 狮子山",
       "event": "2025 深圳 IT 领袖大会暨深港澳 CIO 夏季论坛",
       "type": "主题演讲",
@@ -990,6 +1170,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2025-05-16",
       "dateDetail": "",
       "year": 2025,
+      "sortKey": "2025-05-16",
+      "datePrecision": "source",
       "stage": "招商局集团 / 狮子山",
       "event": "腾讯云数字生态大会·广州",
       "type": "主题演讲＋圆桌",
@@ -1023,6 +1205,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2025-04-24",
       "dateDetail": "",
       "year": 2025,
+      "sortKey": "2025-04-24",
+      "datePrecision": "source",
       "stage": "招商局集团 / 狮子山",
       "event": "FAIR plus 主论坛：具身智能学术与产业前沿论坛",
       "type": "主旨演讲",
@@ -1051,6 +1235,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2025-03-12",
       "dateDetail": "",
       "year": 2025,
+      "sortKey": "2025-03-12",
+      "datePrecision": "source",
       "stage": "招商局集团 / 狮子山",
       "event": "招商局集团“三创力量 向新而行”系列",
       "type": "机构人物/项目报道（文字观点）",
@@ -1084,6 +1270,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2025-03",
       "dateDetail": "报道 03-31 发布；活动日未披露",
       "year": 2025,
+      "sortKey": "2025-03",
+      "datePrecision": "source",
       "stage": "招商局集团 / 狮子山",
       "event": "南方科技大学科技管理学者闭门沙龙",
       "type": "主题演讲＋圆桌",
@@ -1117,6 +1305,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2025-02",
       "dateDetail": "具体日期未公开",
       "year": 2025,
+      "sortKey": "2025-02",
+      "datePrecision": "source",
       "stage": "招商局集团 / 狮子山",
       "event": "Future Z 孵化营大会",
       "type": "圆桌论坛",
@@ -1150,6 +1340,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2025",
       "dateDetail": "具体月日未公开",
       "year": 2025,
+      "sortKey": "2025",
+      "datePrecision": "source",
       "stage": "招商局集团 / 狮子山",
       "event": "腾讯云 TVP“技术夜未眠”直播",
       "type": "直播对谈",
@@ -1178,11 +1370,68 @@ window.PUBLIC_DATA = {
       }
     },
     {
+      "id": 96,
+      "date": "2025年（本人确认）",
+      "dateLabel": "2025",
+      "dateDetail": "",
+      "year": 2025,
+      "sortKey": "2025",
+      "datePrecision": "source",
+      "stage": "招商局集团 / 狮子山",
+      "event": "腾讯青腾项目授课",
+      "type": "课程/专题讲授",
+      "title": "腾讯青腾专题授课",
+      "category": "课程与讲座",
+      "shortType": "课程 / 讲座",
+      "contentLinks": [],
+      "evidenceLinks": [],
+      "publicNote": "目前没有公开内容直链；已确认参与。",
+      "translations": {
+        "en": {
+          "title": "Guest Lecture for Tencent Qingteng",
+          "event": "Tencent Qingteng Program",
+          "type": "Guest lecture"
+        }
+      }
+    },
+    {
+      "id": 107,
+      "date": "2025年（会后报道2025-12-31；具体授课日未公开）",
+      "dateLabel": "2025",
+      "dateDetail": "",
+      "year": 2025,
+      "sortKey": "2025",
+      "datePrecision": "source",
+      "stage": "招商局集团 / 狮子山",
+      "event": "南方科技大学与平安集团“青锐培训计划”2025级第一次集训",
+      "type": "培训授课",
+      "title": "青锐培训计划专题授课",
+      "category": "演讲与报告",
+      "shortType": "演讲 / 报告",
+      "contentLinks": [],
+      "evidenceLinks": [
+        {
+          "label": "南科大新闻网会后报道",
+          "url": "https://newshub.sustech.edu.cn/html/202512/47181.html"
+        }
+      ],
+      "publicNote": "目前没有公开内容直链；已确认参与。",
+      "translations": {
+        "en": {
+          "title": "Guest Lecture for the Qingrui Training Program",
+          "event": "SUSTech and Ping An · Qingrui Training Program, First Session of the 2025 Cohort",
+          "type": "Training lecture"
+        }
+      }
+    },
+    {
       "id": 92,
       "date": "2024-12-03",
       "dateLabel": "2024-12-03",
       "dateDetail": "",
       "year": 2024,
+      "sortKey": "2024-12-03",
+      "datePrecision": "source",
       "stage": "招商局集团 / 狮子山",
       "event": "亿道科技日——AI原生硬件沙龙",
       "type": "嘉宾分享/沙龙讨论",
@@ -1216,6 +1465,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2024-01-30",
       "dateDetail": "",
       "year": 2024,
+      "sortKey": "2024-01-30",
+      "datePrecision": "source",
       "stage": "IDEA 研究院（时任）",
       "event": "阿里云创业者之夜“AI 落地之夜”",
       "type": "群体讨论/观点分享",
@@ -1249,6 +1500,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2024-01-18",
       "dateDetail": "",
       "year": 2024,
+      "sortKey": "2024-01-18",
+      "datePrecision": "source",
       "stage": "IDEA 研究院（时任）",
       "event": "九合创投机器人沙龙（深圳，线上＋线下）",
       "type": "主题分享/沙龙",
@@ -1282,6 +1535,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2023-11-29",
       "dateDetail": "",
       "year": 2023,
+      "sortKey": "2023-11-29",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "2023 人工智能计算大会（AICC）",
       "type": "主题演讲",
@@ -1310,6 +1565,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2023-11-25",
       "dateDetail": "",
       "year": 2023,
+      "sortKey": "2023-11-25",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "创业家年会",
       "type": "主题演讲",
@@ -1343,6 +1600,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2023-10-31—11-02",
       "dateDetail": "",
       "year": 2023,
+      "sortKey": "2023-10-31—11-02",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "2023 云栖大会",
       "type": "主题演讲",
@@ -1371,6 +1630,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2023-10-23—24",
       "dateDetail": "",
       "year": 2023,
+      "sortKey": "2023-10-23—24",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "2023 长沙·中国 1024 程序员节开幕式",
       "type": "多人高峰对话/实质发言",
@@ -1403,6 +1664,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2023-10-13",
       "dateDetail": "",
       "year": 2023,
+      "sortKey": "2023-10-13",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "北京大学第十二期“知存讲座”",
       "type": "讲座/课程",
@@ -1436,6 +1699,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2023-10",
       "dateDetail": "具体日期未披露",
       "year": 2023,
+      "sortKey": "2023-10",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "Founders Space Meetup",
       "type": "主题分享/Meetup",
@@ -1459,6 +1724,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2023-09-22",
       "dateDetail": "",
       "year": 2023,
+      "sortKey": "2023-09-22",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "大模型创业大会",
       "type": "主题分享",
@@ -1492,6 +1759,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2023-09",
       "dateDetail": "具体日期未公开",
       "year": 2023,
+      "sortKey": "2023-09",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "腾讯云 TVP 技术闭门会“AI 创变：大模型时代的机遇与挑战”",
       "type": "主题演讲",
@@ -1525,6 +1794,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2023-08-27",
       "dateDetail": "",
       "year": 2023,
+      "sortKey": "2023-08-27",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "AIRSpace 论坛“科学×艺术×建筑的问题演绎”",
       "type": "主题对谈/论坛发言",
@@ -1558,6 +1829,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2023-08-23",
       "dateDetail": "",
       "year": 2023,
+      "sortKey": "2023-08-23",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "品玩“模型思辨：大模型产业生态论坛——沸腾的资本、踏浪的 AGI”",
       "type": "主题演讲",
@@ -1591,6 +1864,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2023-08-18",
       "dateDetail": "",
       "year": 2023,
+      "sortKey": "2023-08-18",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "浦软创业营（第九期）开营仪式暨汇智 TEK TALK 人工智能产业论坛",
       "type": "主题分享",
@@ -1624,6 +1899,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2023-08-05",
       "dateDetail": "",
       "year": 2023,
+      "sortKey": "2023-08-05",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "前哨科技特训营·深圳分享会“AI 大模型时代的产业机会”",
       "type": "专题讲座/课程分享",
@@ -1652,6 +1929,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2023-08-03",
       "dateDetail": "",
       "year": 2023,
+      "sortKey": "2023-08-03",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "36氪",
       "type": "深度对话",
@@ -1685,6 +1964,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2023-07-22",
       "dateDetail": "",
       "year": 2023,
+      "sortKey": "2023-07-22",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "AGI Playground 2023",
       "type": "主题演讲",
@@ -1718,6 +1999,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2023-07-07",
       "dateDetail": "",
       "year": 2023,
+      "sortKey": "2023-07-07",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "2023 世界人工智能大会·阿里云 MaaS 论坛",
       "type": "圆桌论坛",
@@ -1755,6 +2038,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2023-07",
       "dateDetail": "公众号 07-24 发布；活动日未披露",
       "year": 2023,
+      "sortKey": "2023-07",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "深创投大学堂·AI 主题企业家沙龙“共同进化，引领未来”",
       "type": "主题分享",
@@ -1788,6 +2073,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2023-06-28",
       "dateDetail": "",
       "year": 2023,
+      "sortKey": "2023-06-28",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "2023 火山引擎 V-Tech 体验创新峰会 / 火山方舟生态",
       "type": "主题分享",
@@ -1821,6 +2108,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2023-06-08",
       "dateDetail": "",
       "year": 2023,
+      "sortKey": "2023-06-08",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "36氪 WAVES 新浪潮 2023 大会",
       "type": "圆桌论坛",
@@ -1854,6 +2143,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2023-05-29",
       "dateDetail": "公众号发布日；活动日未单列",
       "year": 2023,
+      "sortKey": "2023-05-29",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "BridgeOne Talk / 道合科技投资",
       "type": "主题分享/公开对谈",
@@ -1887,6 +2178,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2023-05-12",
       "dateDetail": "",
       "year": 2023,
+      "sortKey": "2023-05-12",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "2023《麻省理工科技评论》中国“十大突破性技术”主题峰会",
       "type": "圆桌论坛",
@@ -1920,6 +2213,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2023-05-10",
       "dateDetail": "",
       "year": 2023,
+      "sortKey": "2023-05-10",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "2023 数字经济大会（南京）",
       "type": "圆桌论坛",
@@ -1948,11 +2243,43 @@ window.PUBLIC_DATA = {
       }
     },
     {
+      "id": 102,
+      "date": "2023-04-15—16",
+      "dateLabel": "2023-04-15—16",
+      "dateDetail": "",
+      "year": 2023,
+      "sortKey": "2023-04-15—16",
+      "datePrecision": "source",
+      "stage": "IDEA 研究院",
+      "event": "第六届上海人工智能大会",
+      "type": "大会分享",
+      "title": "第六届上海人工智能大会分享",
+      "category": "演讲与报告",
+      "shortType": "演讲 / 报告",
+      "contentLinks": [],
+      "evidenceLinks": [
+        {
+          "label": "活动预告",
+          "url": "https://zhidx.com/p/360531.html"
+        }
+      ],
+      "publicNote": "目前没有公开内容直链；已确认参与。",
+      "translations": {
+        "en": {
+          "title": "Talk at the 6th Shanghai Artificial Intelligence Conference",
+          "event": "6th Shanghai Artificial Intelligence Conference",
+          "type": "Conference talk"
+        }
+      }
+    },
+    {
       "id": 46,
       "date": "2023-03-21",
       "dateLabel": "2023-03-21",
       "dateDetail": "",
       "year": 2023,
+      "sortKey": "2023-03-21",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "机器之心 ChatGPT 及大模型技术大会",
       "type": "主题演讲",
@@ -1986,6 +2313,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2023-03-03",
       "dateDetail": "",
       "year": 2023,
+      "sortKey": "2023-03-03",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "澎湃新闻",
       "type": "人物专访",
@@ -2019,6 +2348,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2023-02-25",
       "dateDetail": "",
       "year": 2023,
+      "sortKey": "2023-02-25",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "2023 全球人工智能开发者先锋大会（GAIDC）·AIGC 前沿主题论坛《见于既萌，追光而行》",
       "type": "主题圆桌论坛",
@@ -2060,6 +2391,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2023-02-24",
       "dateDetail": "",
       "year": 2023,
+      "sortKey": "2023-02-24",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "OpenI/O 2022 启智开发者大会",
       "type": "主题演讲",
@@ -2088,6 +2421,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2023-02-16",
       "dateDetail": "",
       "year": 2023,
+      "sortKey": "2023-02-16",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "科技日报“深瞳”",
       "type": "深度报道中的采访（文字）",
@@ -2121,6 +2456,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2023-02-10",
       "dateDetail": "",
       "year": 2023,
+      "sortKey": "2023-02-10",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "科技日报 / 央视网",
       "type": "综合报道中的采访（文字）",
@@ -2154,6 +2491,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2023-01-11",
       "dateDetail": "",
       "year": 2023,
+      "sortKey": "2023-01-11",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "DeepTech × 度小满“2023 金融科技趋势展望”线上直播",
       "type": "主题演讲＋圆桌",
@@ -2187,6 +2526,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2022-12-20",
       "dateDetail": "",
       "year": 2022,
+      "sortKey": "2022-12-20",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "财联社",
       "type": "专访",
@@ -2215,11 +2556,43 @@ window.PUBLIC_DATA = {
       }
     },
     {
+      "id": 101,
+      "date": "2022-12-16—17",
+      "dateLabel": "2022-12-16—17",
+      "dateDetail": "",
+      "year": 2022,
+      "sortKey": "2022-12-16—17",
+      "datePrecision": "source",
+      "stage": "IDEA 研究院",
+      "event": "2022 大模型创新论坛·峰会（线上）",
+      "type": "线上演讲",
+      "title": "新时代的智能制造",
+      "category": "演讲与报告",
+      "shortType": "演讲 / 报告",
+      "contentLinks": [],
+      "evidenceLinks": [
+        {
+          "label": "公众号预告精确索引",
+          "url": "https://weixin.sogou.com/weixin?type=2&query=%E5%BC%A0%E5%AE%B6%E5%85%B4%202022%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%88%9B%E6%96%B0%E8%AE%BA%E5%9D%9B"
+        }
+      ],
+      "publicNote": "目前没有公开内容直链；已确认参与。",
+      "translations": {
+        "en": {
+          "title": "Intelligent Manufacturing in a New Era",
+          "event": "2022 Large-Model Innovation Forum and Summit (Online)",
+          "type": "Online talk"
+        }
+      }
+    },
+    {
       "id": 38,
       "date": "2022-12-05",
       "dateLabel": "2022-12-05",
       "dateDetail": "",
       "year": 2022,
+      "sortKey": "2022-12-05",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "“明亮公司”公众号",
       "type": "深度专访（文字问答）",
@@ -2253,6 +2626,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2022-11-25",
       "dateDetail": "",
       "year": 2022,
+      "sortKey": "2022-11-25",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "2022 世界智能制造大会·人工智能赋能智能制造论坛",
       "type": "主题报告/现场演示",
@@ -2290,6 +2665,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2022-11-23",
       "dateDetail": "",
       "year": 2022,
+      "sortKey": "2022-11-23",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "澎湃科技 / 2022 IDEA 大会报道",
       "type": "综合报道中的采访（文字）",
@@ -2323,6 +2700,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2022-11-22",
       "dateDetail": "",
       "year": 2022,
+      "sortKey": "2022-11-22",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "IDEA 大会 2022",
       "type": "圆桌参与（兼主持）",
@@ -2356,6 +2735,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2022-11-09",
       "dateDetail": "",
       "year": 2022,
+      "sortKey": "2022-11-09",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "机器之心“太乙 Stable Diffusion”技术解读直播",
       "type": "线上技术分享/直播",
@@ -2389,6 +2770,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2022-10-13",
       "dateDetail": "",
       "year": 2022,
+      "sortKey": "2022-10-13",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "香港中文大学（深圳）数据科学学院 SDS Colloquium Series",
       "type": "学术讲座（英语；线上＋线下）",
@@ -2422,6 +2805,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2022-10",
       "dateDetail": "具体日期未公开",
       "year": 2022,
+      "sortKey": "2022-10",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "品玩十周年开放论坛",
       "type": "主题演讲",
@@ -2455,6 +2840,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2022-09-02",
       "dateDetail": "",
       "year": 2022,
+      "sortKey": "2022-09-02",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "2022 世界人工智能大会“大规模预训练模型”论坛",
       "type": "主题演讲＋圆桌论坛",
@@ -2492,6 +2879,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2022-08-24",
       "dateDetail": "",
       "year": 2022,
+      "sortKey": "2022-08-24",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "RE/IN 在线技术沙龙/直播",
       "type": "在线圆桌",
@@ -2525,6 +2914,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2022-08-14",
       "dateDetail": "",
       "year": 2022,
+      "sortKey": "2022-08-14",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "TEDxShenzhen 2022 年度大会",
       "type": "TEDx 演讲",
@@ -2566,6 +2957,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2022-04-21",
       "dateDetail": "",
       "year": 2022,
+      "sortKey": "2022-04-21",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "华东师范大学“知行讲堂”（线上）",
       "type": "学术讲座",
@@ -2599,6 +2992,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2021-12-10",
       "dateDetail": "",
       "year": 2021,
+      "sortKey": "2021-12-10",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "2021 凤凰网科技峰会",
       "type": "主题演讲",
@@ -2636,6 +3031,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2021-11-22",
       "dateDetail": "",
       "year": 2021,
+      "sortKey": "2021-11-22",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "IDEA 大会 2021",
       "type": "圆桌参与（兼主持）",
@@ -2669,6 +3066,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2021-11-20",
       "dateDetail": "",
       "year": 2021,
+      "sortKey": "2021-11-20",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "ArchSummit 全球架构师峰会·深圳",
       "type": "主题演讲/课程视频",
@@ -2701,11 +3100,43 @@ window.PUBLIC_DATA = {
       }
     },
     {
+      "id": 98,
+      "date": "2021-10-28（沿原表日期，具体报告日仍待独立复核）",
+      "dateLabel": "2021-10-28",
+      "dateDetail": "",
+      "year": 2021,
+      "sortKey": "2021-10-28",
+      "datePrecision": "source",
+      "stage": "IDEA 研究院",
+      "event": "2021 中国计算机大会（CNCC）",
+      "type": "专题报告",
+      "title": "大模型时代的认知机器学习",
+      "category": "演讲与报告",
+      "shortType": "演讲 / 报告",
+      "contentLinks": [],
+      "evidenceLinks": [
+        {
+          "label": "CCF会前报道与议程",
+          "url": "https://www.ccf.org.cn/Media_list/cncc/2021-10-10/745187.shtml"
+        }
+      ],
+      "publicNote": "目前没有公开内容直链；已确认参与。",
+      "translations": {
+        "en": {
+          "title": "Cognitive Machine Learning in the Era of Large Models",
+          "event": "China National Computer Congress 2021 (CNCC)",
+          "type": "Talk"
+        }
+      }
+    },
+    {
       "id": 26,
       "date": "2021-10-23—24",
       "dateLabel": "2021-10-23—24",
       "dateDetail": "",
       "year": 2021,
+      "sortKey": "2021-10-23—24",
+      "datePrecision": "source",
       "stage": "IDEA 研究院",
       "event": "第四届上海人工智能大会",
       "type": "圆桌论坛",
@@ -2734,11 +3165,43 @@ window.PUBLIC_DATA = {
       }
     },
     {
+      "id": 100,
+      "date": "2021-05-21—22",
+      "dateLabel": "2021-05-21—22",
+      "dateDetail": "",
+      "year": 2021,
+      "sortKey": "2021-05-21—22",
+      "datePrecision": "source",
+      "stage": "过渡阶段（360数科／IDEA）",
+      "event": "2021 青岛金融科技领航产业高峰论坛",
+      "type": "论坛分享",
+      "title": "青岛金融科技领航产业高峰论坛分享",
+      "category": "演讲与报告",
+      "shortType": "演讲 / 报告",
+      "contentLinks": [],
+      "evidenceLinks": [
+        {
+          "label": "论坛活动页",
+          "url": "https://www.weiyangx.com/385903.html"
+        }
+      ],
+      "publicNote": "目前没有公开内容直链；已确认参与。",
+      "translations": {
+        "en": {
+          "title": "Talk at the Qingdao Fintech Industry Leadership Summit",
+          "event": "2021 Qingdao Fintech Industry Leadership Summit",
+          "type": "Forum talk"
+        }
+      }
+    },
+    {
       "id": 25,
       "date": "2021-03-06",
       "dateLabel": "2021-03-06",
       "dateDetail": "",
       "year": 2021,
+      "sortKey": "2021-03-06",
+      "datePrecision": "source",
       "stage": "360 金融/360 数科",
       "event": "沪港金融科技云论坛",
       "type": "主题演讲",
@@ -2772,6 +3235,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2021-01-20",
       "dateDetail": "",
       "year": 2021,
+      "sortKey": "2021-01-20",
+      "datePrecision": "source",
       "stage": "360 金融/360 数科",
       "event": "银行业 AI 生态云峰会 / 雷峰网公开课（线上）",
       "type": "在线主题演讲/公开课",
@@ -2809,6 +3274,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2021-01-07",
       "dateDetail": "",
       "year": 2021,
+      "sortKey": "2021-01-07",
+      "datePrecision": "source",
       "stage": "360 数科",
       "event": "“容言创新”公众号",
       "type": "人物专访（文字问答）",
@@ -2842,6 +3309,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2020-12-23",
       "dateDetail": "",
       "year": 2020,
+      "sortKey": "2020-12-23",
+      "datePrecision": "source",
       "stage": "360 数科",
       "event": "凤凰网科技",
       "type": "专访",
@@ -2875,6 +3344,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2020-12-13",
       "dateDetail": "",
       "year": 2020,
+      "sortKey": "2020-12-13",
+      "datePrecision": "source",
       "stage": "360 金融/360 数科",
       "event": "2020 上海金融论坛",
       "type": "主题演讲＋圆桌",
@@ -2908,6 +3379,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2020-11-25",
       "dateDetail": "视频页 11-26 发布",
       "year": 2020,
+      "sortKey": "2020-11-25",
+      "datePrecision": "source",
       "stage": "360 金融/360 数科",
       "event": "InfoQ“大咖说”",
       "type": "直播/视频对谈",
@@ -2945,6 +3418,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2020-11-04",
       "dateDetail": "",
       "year": 2020,
+      "sortKey": "2020-11-04",
+      "datePrecision": "source",
       "stage": "360 金融/360 数科",
       "event": "全球金融科技创业大赛总决赛暨长三角金融科技高峰论坛",
       "type": "圆桌论坛",
@@ -2973,6 +3448,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2020-09-22",
       "dateDetail": "",
       "year": 2020,
+      "sortKey": "2020-09-22",
+      "datePrecision": "source",
       "stage": "360 金融/360 数科",
       "event": "“智能、普惠、链接——360 数科技术开放日”",
       "type": "主题演讲",
@@ -3010,6 +3487,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2020-08-22—23",
       "dateDetail": "",
       "year": 2020,
+      "sortKey": "2020-08-22—23",
+      "datePrecision": "source",
       "stage": "360 金融/360 数科",
       "event": "第三届上海人工智能大会暨 IVPAI 2020",
       "type": "主题报告",
@@ -3043,6 +3522,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2020-08-17",
       "dateDetail": "",
       "year": 2020,
+      "sortKey": "2020-08-17",
+      "datePrecision": "source",
       "stage": "360 金融/360 数科",
       "event": "ISC 2020 第八届互联网安全大会",
       "type": "主题演讲",
@@ -3076,6 +3557,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2020-07-13",
       "dateDetail": "",
       "year": 2020,
+      "sortKey": "2020-07-13",
+      "datePrecision": "source",
       "stage": "360 金融",
       "event": "新浪财经",
       "type": "专访",
@@ -3109,6 +3592,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2020-07-11",
       "dateDetail": "",
       "year": 2020,
+      "sortKey": "2020-07-11",
+      "datePrecision": "source",
       "stage": "360 金融/360 数科",
       "event": "2020 世界人工智能大会开发者日",
       "type": "主题演讲",
@@ -3142,6 +3627,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2020-07-03",
       "dateDetail": "",
       "year": 2020,
+      "sortKey": "2020-07-03",
+      "datePrecision": "source",
       "stage": "360 金融/360 数科",
       "event": "AI ProCon 2020",
       "type": "主题演讲",
@@ -3175,6 +3662,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2020-04-27",
       "dateDetail": "",
       "year": 2020,
+      "sortKey": "2020-04-27",
+      "datePrecision": "source",
       "stage": "360 金融",
       "event": "AI Tech Camp / CSDN 系采访",
       "type": "独家专访",
@@ -3208,6 +3697,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2019-12-06",
       "dateDetail": "",
       "year": 2019,
+      "sortKey": "2019-12-06",
+      "datePrecision": "source",
       "stage": "蚂蚁金服",
       "event": "2019 中国大数据技术大会（BDTC）",
       "type": "主题演讲",
@@ -3241,6 +3732,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2019-09-22",
       "dateDetail": "",
       "year": 2019,
+      "sortKey": "2019-09-22",
+      "datePrecision": "source",
       "stage": "蚂蚁金服",
       "event": "2019 中国人工智能大会（CCAI 2019）",
       "type": "大会主题报告",
@@ -3274,6 +3767,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2019-08",
       "dateDetail": "具体日未公开；报道08-26／08-27发布",
       "year": 2019,
+      "sortKey": "2019-08",
+      "datePrecision": "source",
       "stage": "蚂蚁金服",
       "event": "上海《希望之地》新书分享活动",
       "type": "嘉宾对谈",
@@ -3311,6 +3806,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2019-05-26",
       "dateDetail": "",
       "year": 2019,
+      "sortKey": "2019-05-26",
+      "datePrecision": "source",
       "stage": "蚂蚁金服",
       "event": "第十二届中国 R 会议（北京）自然语言处理专场",
       "type": "专题报告",
@@ -3344,6 +3841,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2018-09-26",
       "dateDetail": "",
       "year": 2018,
+      "sortKey": "2018-09-26",
+      "datePrecision": "source",
       "stage": "蚂蚁金服",
       "event": "教育部重点领域部分校企对接会（上海）",
       "type": "专题报告",
@@ -3372,6 +3871,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2018-06-06—06-22",
       "dateDetail": "为期两周；各站精确日期未全公开",
       "year": 2018,
+      "sortKey": "2018-06-06—06-22",
+      "datePrecision": "source",
       "stage": "蚂蚁金服",
       "event": "蚂蚁金服 2018 ATEC 高校技术论坛巡回（哈尔滨、北京、上海、南京）",
       "type": "巡回技术演讲",
@@ -3405,6 +3906,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2018-05-11",
       "dateDetail": "",
       "year": 2018,
+      "sortKey": "2018-05-11",
+      "datePrecision": "source",
       "stage": "蚂蚁金服",
       "event": "云栖社区 / MISA",
       "type": "团队专访",
@@ -3438,6 +3941,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2018-04-25",
       "dateDetail": "",
       "year": 2018,
+      "sortKey": "2018-04-25",
+      "datePrecision": "source",
       "stage": "蚂蚁金服",
       "event": "ATEC 蚂蚁开发者大赛启动活动",
       "type": "赛题讲解/技术报告",
@@ -3471,6 +3976,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2018-03-08",
       "dateDetail": "",
       "year": 2018,
+      "sortKey": "2018-03-08",
+      "datePrecision": "source",
       "stage": "蚂蚁金服",
       "event": "将门技术社群线上分享（TechBeat／Bilibili 回放）",
       "type": "视频课程/长讲座",
@@ -3507,68 +4014,27 @@ window.PUBLIC_DATA = {
       }
     },
     {
-      "id": 3,
-      "date": "2018-01-15",
-      "dateLabel": "2018-01-15",
-      "dateDetail": "",
-      "year": 2018,
-      "stage": "蚂蚁金服",
-      "event": "新智元 / 阿里云开发者社区",
-      "type": "综合报道中的采访引语（文字）",
-      "title": "拍照定损如何改变保险理赔",
-      "category": "访谈与文字",
-      "shortType": "访谈 / 文字",
-      "contentLinks": [
-        {
-          "label": "报道正文及本人引语 ↗",
-          "url": "https://developer.aliyun.com/article/364206"
-        }
-      ],
-      "evidenceLinks": [
-        {
-          "label": "阿里云开发者社区原页",
-          "url": "https://developer.aliyun.com/article/364206"
-        }
-      ],
-      "publicNote": "多人综合报道，仅收录明确归属张家兴本人的采访引语；不将其他嘉宾的发言或报道主标题算作本人演讲。",
-      "translations": {
-        "en": {
-          "title": "How Photo-Based Damage Assessment Changes Insurance Claims",
-          "event": "AI Era / Alibaba Cloud Developer Community",
-          "type": "Interview excerpts"
-        }
-      }
-    },
-    {
-      "id": 2,
-      "date": "2017-11-11",
-      "dateLabel": "2017-11-11",
+      "id": 97,
+      "date": "2017-05-26（本人确认）",
+      "dateLabel": "2017-05-26",
       "dateDetail": "",
       "year": 2017,
+      "sortKey": "2017-05-26",
+      "datePrecision": "source",
       "stage": "蚂蚁金服",
-      "event": "《金融时报》中文网（界面新闻转述）",
-      "type": "媒体采访（文字）",
-      "title": "天量销售额背后的金融科技创新",
-      "category": "访谈与文字",
-      "shortType": "访谈 / 文字",
-      "contentLinks": [
-        {
-          "label": "核心采访内容 ↗",
-          "url": "https://www.jiemian.com/article/1745037.html"
-        }
-      ],
-      "evidenceLinks": [
-        {
-          "label": "界面新闻对原采访的详细转述",
-          "url": "https://www.jiemian.com/article/1745037.html"
-        }
-      ],
-      "publicNote": "",
+      "event": "中欧商学院授课",
+      "type": "课程/专题讲授",
+      "title": "中欧商学院专题授课",
+      "category": "课程与讲座",
+      "shortType": "课程 / 讲座",
+      "contentLinks": [],
+      "evidenceLinks": [],
+      "publicNote": "目前没有公开内容直链；已确认参与。",
       "translations": {
         "en": {
-          "title": "Fintech Innovation Behind Record-Breaking Sales",
-          "event": "Financial Times Chinese · Reported by Jiemian",
-          "type": "Media interview"
+          "title": "Guest Lecture at CEIBS",
+          "event": "China Europe International Business School",
+          "type": "Guest lecture"
         }
       }
     },
@@ -3578,6 +4044,8 @@ window.PUBLIC_DATA = {
       "dateLabel": "2016-09",
       "dateDetail": "页面 09-01 发布；活动日未披露",
       "year": 2016,
+      "sortKey": "2016-09",
+      "datePrecision": "source",
       "stage": "蚂蚁金服",
       "event": "云栖社区 Cloud TechDay 第 20 期",
       "type": "技术演讲/公开课",
@@ -10554,10 +11022,20 @@ window.PUBLIC_DATA = {
     "expressionReviewDate": "2026-10-29",
     "expressionOriginalCutoff": "2026-08-26",
     "expressionVideoSupplementDate": "2026-11-23",
-    "expressionActivitySupplementDate": "2026-11-24",
-    "expressionUserConfirmationDate": "2026-11-24",
-    "expressionDateCorrectionDate": "2026-11-24",
-    "expressionSupplementCount": 6,
+    "expressionActivitySupplementDate": "2026-12-08",
+    "expressionUserConfirmationDate": "2026-12-08",
+    "expressionDateCorrectionDate": "2026-12-08",
+    "expressionSupplementCount": 18,
+    "expressionLatestPromotionCount": 9,
+    "expressionLatestPromotionGrossCount": 10,
+    "expressionRetirementDate": "2026-12-08",
+    "expressionRetiredIds": [
+      2,
+      3,
+      106
+    ],
+    "expressionPendingCount": 0,
+    "expressionLocalOnlyUpdateDate": "2026-12-08",
     "patentCutoff": "2026-10-18",
     "paperCutoff": "2026-11-25",
     "paperCounting": {
