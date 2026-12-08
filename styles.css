@@ -119,3 +119,6 @@ html[lang="en"] .compact-list .compact-resource{font-size:13px}
  html[lang="en"] .compact-list .compact-details{gap:6px}
  html[lang="en"] .compact-list .compact-resources{gap:6px}
 }
+
+.footer-filing{max-width:1248px;margin:0 auto;padding:0 32px 24px;text-align:center;font-size:14px;color:var(--muted)}
+.icp-registration:hover{text-decoration:underline}
