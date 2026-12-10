@@ -591,6 +591,41 @@ window.PUBLIC_DATA = {
       }
     },
     {
+      "id": 110,
+      "date": "2026-04-23",
+      "dateLabel": "2026-04-23",
+      "dateDetail": "",
+      "year": 2026,
+      "sortKey": "2026-04-23",
+      "datePrecision": "source",
+      "stage": "招商局集团 / 狮子山",
+      "event": "腾讯新闻“阅见共振”世界读书日接力直播·深圳场",
+      "type": "直播对谈",
+      "title": "在 AI 时代，夺回思考的能力",
+      "category": "圆桌与对谈",
+      "shortType": "圆桌 / 对谈",
+      "contentLinks": [
+        {
+          "label": "深圳场对谈内容摘要 ↗",
+          "url": "https://news.sina.cn/sx/2026-04-26/detail-inhvuxuh9986543.d.html"
+        }
+      ],
+      "evidenceLinks": [
+        {
+          "label": "世界读书日活动回顾及现场照片",
+          "url": "https://news.sina.cn/sx/2026-04-26/detail-inhvuxuh9986543.d.html"
+        }
+      ],
+      "publicNote": "",
+      "translations": {
+        "en": {
+          "title": "Reclaiming the Ability to Think in the AI Era",
+          "event": "Tencent News · World Book Day Livestream, Shenzhen Session",
+          "type": "Live panel discussion"
+        }
+      }
+    },
+    {
       "id": 85,
       "date": "2026-03-27—28",
       "dateLabel": "2026-03-27—28",
@@ -877,6 +912,10 @@ window.PUBLIC_DATA = {
         {
           "label": "圆桌完整实录 ↗",
           "url": "https://www.thepaper.cn/newsDetail_forward_32020758"
+        },
+        {
+          "label": "广西日报：本人关于训练数据和模型架构的发言 ↗",
+          "url": "https://www.gxnews.com.cn/staticpages/20260113/newgx69661635-21895202.shtml"
         }
       ],
       "evidenceLinks": [
@@ -1421,6 +1460,40 @@ window.PUBLIC_DATA = {
           "title": "Guest Lecture for the Qingrui Training Program",
           "event": "SUSTech and Ping An · Qingrui Training Program, First Session of the 2025 Cohort",
           "type": "Training lecture"
+        }
+      }
+    },
+    {
+      "id": 108,
+      "date": "2025年（本人具体授课日未确认）",
+      "dateLabel": "2025",
+      "dateDetail": "",
+      "year": 2025,
+      "sortKey": "2025",
+      "datePrecision": "source",
+      "stage": "招商局集团 / 狮子山",
+      "event": "清华大学经济管理深圳研究院AI创业者加速营",
+      "type": "课程/专题讲授",
+      "title": "清华经管深圳AI创业者加速营专题授课",
+      "category": "课程与讲座",
+      "shortType": "课程 / 讲座",
+      "contentLinks": [],
+      "evidenceLinks": [
+        {
+          "label": "公开招生稿及拟邀师资",
+          "url": "https://www.toutiao.com/article/7497534134148268607/"
+        },
+        {
+          "label": "福田区科工局开营报道：项目与承办方旁证",
+          "url": "https://www.szft.gov.cn/ftqkjj/gkmlpt/content/12/12261/post_12261312.html"
+        }
+      ],
+      "publicNote": "目前没有公开内容直链；已确认参与。",
+      "translations": {
+        "en": {
+          "title": "Guest Lecture for the AI Entrepreneurship Accelerator",
+          "event": "Tsinghua Shenzhen Institute of Economics and Management · AI Entrepreneurship Accelerator",
+          "type": "Guest lecture"
         }
       }
     },
@@ -2190,12 +2263,20 @@ window.PUBLIC_DATA = {
         {
           "label": "活动回放页 ↗",
           "url": "https://www.yunxianchang.com/meeting_pc/4653"
+        },
+        {
+          "label": "主办媒体会后整理 ↗",
+          "url": "https://www.sina.cn/news/detail/4902841473310460.html"
         }
       ],
       "evidenceLinks": [
         {
           "label": "活动议程/回放页",
           "url": "https://www.yunxianchang.com/meeting_pc/4653"
+        },
+        {
+          "label": "《麻省理工科技评论》官方微博回顾",
+          "url": "https://www.sina.cn/news/detail/4902841473310460.html"
         }
       ],
       "publicNote": "",
@@ -2482,6 +2563,44 @@ window.PUBLIC_DATA = {
           "title": "ChatGPT Takes Off: Where Does China's Research Stand?",
           "event": "Science and Technology Daily / CCTV",
           "type": "Interview excerpts"
+        }
+      }
+    },
+    {
+      "id": 109,
+      "date": "2023-01-12",
+      "dateLabel": "2023-01-12",
+      "dateDetail": "",
+      "year": 2023,
+      "sortKey": "2023-01-12",
+      "datePrecision": "source",
+      "stage": "IDEA 研究院",
+      "event": "第二届机器之心 AI 科技年会·AIGC 技术应用论坛",
+      "type": "线上主题演讲",
+      "title": "共建开源开放的 AIGC",
+      "category": "演讲与报告",
+      "shortType": "演讲 / 报告",
+      "contentLinks": [],
+      "evidenceLinks": [
+        {
+          "label": "机器之心会后回顾",
+          "url": "https://www.sohu.com/a/629031144_129720"
+        },
+        {
+          "label": "主办方议程",
+          "url": "https://www.bagevent.com/event/8380419"
+        },
+        {
+          "label": "主办方预告的公开同步页",
+          "url": "https://cloud.tencent.com/developer/article/2250247"
+        }
+      ],
+      "publicNote": "目前没有公开内容直链；已确认参与。",
+      "translations": {
+        "en": {
+          "title": "Building an Open-Source and Open AIGC Ecosystem",
+          "event": "2nd Synced AI Technology Annual Conference · AIGC Technology and Applications Forum",
+          "type": "Online talk"
         }
       }
     },
@@ -3462,7 +3581,11 @@ window.PUBLIC_DATA = {
           "url": "https://www.rmzxw.com.cn/c/2020-09-23/2675339.shtml"
         },
         {
-          "label": "详细报道及会后采访 ↗",
+          "label": "雷峰网会后采访原发 ↗",
+          "url": "https://m.leiphone.com/category/fintech/sCF93RUNzLtova82.html"
+        },
+        {
+          "label": "新浪转载 ↗",
           "url": "https://finance.sina.cn/tech/2020-10-03/detail-iivhuipp7806461.d.html?fromtech=1"
         }
       ],
